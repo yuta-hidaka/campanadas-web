@@ -25,6 +25,13 @@ const Layout = ({ location, title, children }) => {
       <header className="global-header">{header}</header>
       <main>{children}</main>
       <footer>
+        <nav aria-label="Legal and support">
+          <Link to="/privacy/">Privacy · Privacidad · プライバシー</Link>
+          {" · "}
+          <Link to="/terms/">Terms · Condiciones · 利用規約</Link>
+          {" · "}
+          <Link to="/support/">Support · Ayuda · サポート</Link>
+        </nav>
         © {new Date().getFullYear()}, Campanadas By -Yuta Hidaka-
       </footer>
     </div>

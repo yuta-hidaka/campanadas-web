@@ -31,3 +31,5 @@ iOSネイティブ版のカウントダウンは端末の現地時刻に合わ�
 開発者への支援は任意です。Apple経由の購入に関するお問い合わせは[Appleの請求サポート](https://support.apple.com/ja-jp/billing)をご利用ください。
 
 [Privacy Policy / Política de privacidad / プライバシーポリシー](/privacy/)
+
+[Terms of Service / Condiciones de uso / 利用規約](/terms/)
