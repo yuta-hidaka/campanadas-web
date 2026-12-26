@@ -4,7 +4,7 @@ date: "2026-12-26T00:00:00.000Z"
 description: "Privacy information for Las Campanadas, including the native iOS version and earlier ad-supported versions."
 ---
 
-**Last updated / Última actualización / 更新日: 2026-12-26**
+**Last updated / Última actualización / 更新日: 2026-12-27**
 
 Las Campanadas is developed by Yuta Hidaka. This policy describes the handling of information by the app, distinguishing the native iOS version 3.0.0 and later from earlier versions that include advertising.
 
@@ -13,7 +13,7 @@ Las Campanadas is developed by Yuta Hidaka. This policy describes the handling o
 ### Aplicación nativa para iOS (versión 3.0.0 y posteriores)
 
 - No requiere una cuenta. La cuenta atrás y las campanadas se calculan en el dispositivo a partir de su calendario y hora local. Los recordatorios son notificaciones locales, y el estado de la cuenta atrás se guarda en el dispositivo.
-- Esta versión no incorpora publicidad, servicios de análisis de terceros ni seguimiento. La aplicación no envía al desarrollador datos personales, identificadores publicitarios ni información de ubicación.
+- Esta versión utiliza Google AdMob para mostrar anuncios. Google puede tratar identificadores del dispositivo, dirección IP, ubicación aproximada, interacciones con anuncios y datos de rendimiento y diagnóstico para mostrar y medir anuncios y para el funcionamiento del servicio. Cuando corresponda, puedes gestionar tus opciones desde «Privacidad de anuncios» en la app. Consulta la [política de privacidad de Google](https://policies.google.com/privacy) y [cómo utiliza Google la información de las aplicaciones asociadas](https://policies.google.com/technologies/partner-sites).
 - Las aportaciones voluntarias se tramitan mediante las compras dentro de la app de Apple. Apple gestiona el pago conforme a su propia política de privacidad; la aplicación comprueba el resultado de la transacción mediante StoreKit. El desarrollador no recibe los datos de la tarjeta de pago a través de la app. Ninguna función requiere un pago.
 - Si el usuario decide compartir una felicitación, se abre el menú para compartir del sistema. La aplicación no envía automáticamente mensajes ni selecciona destinatarios.
 
@@ -34,7 +34,7 @@ Si se pone en contacto con el desarrollador, su dirección de correo y el conten
 ### Native iOS app (version 3.0.0 and later)
 
 - No account is required. The countdown and chimes use your device's local calendar and time. Reminders are local notifications, and countdown state is stored on your device.
-- This version contains no advertising SDKs, third-party analytics or tracking. The app does not transmit personal information, advertising identifiers or location information to the developer.
+- This version uses Google AdMob to display ads. Google may process device identifiers, IP address, approximate location, ad interactions, and performance and diagnostic data to serve and measure ads and operate the service. Where applicable, you can manage your choices under “Ad privacy” in the app. See [Google's Privacy Policy](https://policies.google.com/privacy) and [how Google uses information from partner apps](https://policies.google.com/technologies/partner-sites).
 - Optional tips are processed through Apple's in-app purchases. Apple handles payment under its own privacy policy; the app verifies the transaction through StoreKit. The developer does not receive your payment card details through the app. All features are available without payment.
 - If you choose to share a New Year greeting, the system share sheet opens. The app does not automatically send messages or select recipients.
 
@@ -55,7 +55,7 @@ If you contact the developer, your email address and message are used to respond
 ### iOSネイティブ版（バージョン3.0.0以降）
 
 - アカウント登録は不要です。カウントダウンと鐘の時刻は、端末の日付・現地時刻を使って計算します。通知は端末内で設定し、カウントダウンの状態も端末内に保存します。
-- このバージョンには広告SDK、第三者のアクセス解析、トラッキングを組み込んでいません。アプリから開発者へ個人情報、広告識別子、位置情報を送信することはありません。
+- このバージョンは広告の表示にGoogle AdMobを使用します。Googleは広告の配信・測定やサービスの提供のため、端末識別子、IPアドレス、おおよその位置、広告への操作、性能・診断データを処理する場合があります。対象となる場合は、アプリ内の「広告のプライバシー」から設定を変更できます。[Googleのプライバシーポリシー](https://policies.google.com/privacy)および[Googleによるパートナーアプリの情報の利用](https://policies.google.com/technologies/partner-sites)もご確認ください。
 - 任意の開発者支援にはAppleのアプリ内課金を使用します。支払いはAppleが処理し、アプリはStoreKitで取引結果を確認します。開発者はアプリを通じてクレジットカード情報を受け取りません。支払いをしなくてもすべての機能をご利用いただけます。
 - 新年の挨拶は端末の共有メニューから任意で送信できます。アプリが自動的に送信することや、送信先を選ぶことはありません。
 
