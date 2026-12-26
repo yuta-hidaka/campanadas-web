@@ -1,72 +1,60 @@
 ---
-title: privacy
-date: "2021-01-01T22:12:03.284Z"
-description: "privacy"
+title: Privacy Policy · Política de privacidad · プライバシーポリシー
+date: "2026-12-26T00:00:00.000Z"
+description: "Privacy information for Las Campanadas, including the native iOS version and earlier ad-supported versions."
 ---
-# Términos y Condiciones de Uso
 
+**Last updated / Última actualización / 更新日: 2026-12-26**
 
-## INFORMACIÓN RELEVANTE
+Las Campanadas is developed by Yuta Hidaka. This policy describes the handling of information by the app, distinguishing the native iOS version 3.0.0 and later from earlier versions that include advertising.
 
+## Español
 
-Es requisito necesario para la adquisición de los productos que se ofrecen en este sitio, que lea y acepte los siguientes Términos y Condiciones que a continuación se redactan. El uso de nuestros servicios así como la compra de nuestros productos implicará que usted ha leído y aceptado los Términos y Condiciones de Uso en el presente documento. Todas los productos  que son ofrecidos por nuestro sitio web pudieran ser creadas, cobradas, enviadas o presentadas por una página web tercera y en tal caso estarían sujetas a sus propios Términos y Condiciones. En algunos casos, para adquirir un producto, será necesario el registro por parte del usuario, con ingreso de datos personales fidedignos y definición de una contraseña.
+### Aplicación nativa para iOS (versión 3.0.0 y posteriores)
 
+- No requiere una cuenta. La cuenta atrás y las campanadas se calculan en el dispositivo a partir de su calendario y hora local. Los recordatorios son notificaciones locales, y el estado de la cuenta atrás se guarda en el dispositivo.
+- Esta versión no incorpora publicidad, servicios de análisis de terceros ni seguimiento. La aplicación no envía al desarrollador datos personales, identificadores publicitarios ni información de ubicación.
+- Las aportaciones voluntarias se tramitan mediante las compras dentro de la app de Apple. Apple gestiona el pago conforme a su propia política de privacidad; la aplicación comprueba el resultado de la transacción mediante StoreKit. El desarrollador no recibe los datos de la tarjeta de pago a través de la app. Ninguna función requiere un pago.
+- Si el usuario decide compartir una felicitación, se abre el menú para compartir del sistema. La aplicación no envía automáticamente mensajes ni selecciona destinatarios.
 
-El usuario puede elegir y cambiar la clave para su acceso de administración de la cuenta en cualquier momento, en caso de que se haya registrado y que sea necesario para la compra de alguno de nuestros productos. Campanadas no asume la responsabilidad en caso de que entregue dicha clave a terceros.
+### Versiones anteriores y Android con publicidad
 
+Estas versiones pueden incorporar Google AdMob. El servicio publicitario puede tratar identificadores del dispositivo, dirección IP, interacciones con anuncios y otros datos según la configuración del dispositivo y el consentimiento aplicable. En iOS, el permiso de seguimiento se puede gestionar en Ajustes. Consulte la [política de privacidad de Google](https://policies.google.com/privacy) y [cómo utiliza Google la información de las aplicaciones asociadas](https://policies.google.com/technologies/partner-sites).
 
-Todas las compras y transacciones que se lleven a cabo por medio de este sitio web, están sujetas a un proceso de confirmación y verificación, el cual podría incluir la verificación del stock y disponibilidad de producto, validación de la forma de pago, validación de la factura (en caso de existir) y el cumplimiento de las condiciones requeridas por el medio de pago seleccionado. En algunos casos puede que se requiera una verificación por medio de correo electrónico.
+### Contacto y sitio web
 
+Si se pone en contacto con el desarrollador, su dirección de correo y el contenido de su mensaje se utilizan para responder y resolver la consulta. La plataforma que aloja este sitio puede procesar datos técnicos necesarios para servir y proteger el sitio. Puede solicitar información, corrección o supresión de los datos que el desarrollador conserve enviando una consulta a [la dirección de soporte](mailto:yuta322@gmail.com). Consulte también la [política de privacidad de Apple](https://www.apple.com/legal/privacy/).
 
-Los precios de los productos ofrecidos en esta Tienda Online es válido solamente en las compras realizadas en este sitio web.
+## English
 
+### Native iOS app (version 3.0.0 and later)
 
-## LICENCIA
+- No account is required. The countdown and chimes use your device's local calendar and time. Reminders are local notifications, and countdown state is stored on your device.
+- This version contains no advertising SDKs, third-party analytics or tracking. The app does not transmit personal information, advertising identifiers or location information to the developer.
+- Optional tips are processed through Apple's in-app purchases. Apple handles payment under its own privacy policy; the app verifies the transaction through StoreKit. The developer does not receive your payment card details through the app. All features are available without payment.
+- If you choose to share a New Year greeting, the system share sheet opens. The app does not automatically send messages or select recipients.
 
+### Earlier versions and ad-supported Android versions
 
-Campanadas  a través de su sitio web concede una licencia para que los usuarios utilicen  los productos que son vendidos en este sitio web de acuerdo a los Términos y Condiciones que se describen en este documento.
+These versions may include Google AdMob. Advertising services may process device identifiers, IP addresses, ad interactions and other information depending on device settings and applicable consent. On iOS, tracking permission can be managed in Settings. See [Google's Privacy Policy](https://policies.google.com/privacy) and [how Google uses information from partner apps](https://policies.google.com/technologies/partner-sites).
 
+### Support and website
 
-## USO NO AUTORIZADO
+If you contact the developer, your email address and message are used to respond to and resolve your request. The hosting provider may process technical information needed to serve and secure this website. To ask about, correct or request deletion of information held by the developer, contact [support](mailto:yuta322@gmail.com). See also [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
+## 日本語
 
-En caso de que aplique (para venta de software, templetes, u otro producto de diseño y programación) usted no puede colocar uno de nuestros productos, modificado o sin modificar, en un CD, sitio web o ningún otro medio y ofrecerlos para la redistribución o la reventa de ningún tipo.
+### iOSネイティブ版（バージョン3.0.0以降）
 
+- アカウント登録は不要です。カウントダウンと鐘の時刻は、端末の日付・現地時刻を使って計算します。通知は端末内で設定し、カウントダウンの状態も端末内に保存します。
+- このバージョンには広告SDK、第三者のアクセス解析、トラッキングを組み込んでいません。アプリから開発者へ個人情報、広告識別子、位置情報を送信することはありません。
+- 任意の開発者支援にはAppleのアプリ内課金を使用します。支払いはAppleが処理し、アプリはStoreKitで取引結果を確認します。開発者はアプリを通じてクレジットカード情報を受け取りません。支払いをしなくてもすべての機能をご利用いただけます。
+- 新年の挨拶は端末の共有メニューから任意で送信できます。アプリが自動的に送信することや、送信先を選ぶことはありません。
 
-## PROPIEDAD
+### 以前のバージョンおよび広告付きAndroid版
 
+これらのバージョンではGoogle AdMobを使用している場合があります。広告サービスは、端末の設定や適用される同意に応じて、端末識別子、IPアドレス、広告への操作などの情報を処理することがあります。iOSのトラッキング許可は設定アプリで変更できます。[Googleのプライバシーポリシー](https://policies.google.com/privacy)および[Googleによるパートナーアプリの情報の利用](https://policies.google.com/technologies/partner-sites)をご確認ください。
 
-Usted no puede declarar propiedad intelectual o exclusiva a ninguno de nuestros productos, modificado o sin modificar. Todos los productos son propiedad  de los proveedores del contenido. En caso de que no se especifique lo contrario, nuestros productos se proporcionan  sin ningún tipo de garantía, expresa o implícita. En ningún esta compañía será  responsables de ningún daño incluyendo, pero no limitado a, daños directos, indirectos, especiales, fortuitos o consecuentes u otras pérdidas resultantes del uso o de la imposibilidad de utilizar nuestros productos.
+### お問い合わせとウェブサイト
 
-
-## POLÍTICA DE REEMBOLSO Y GARANTÍA
-
-
-En el caso de productos que sean  mercancías irrevocables no-tangibles, no realizamos reembolsos después de que se envíe el producto, usted tiene la responsabilidad de entender antes de comprarlo.  Le pedimos que lea cuidadosamente antes de comprarlo. Hacemos solamente excepciones con esta regla cuando la descripción no se ajusta al producto. Hay algunos productos que pudieran tener garantía y posibilidad de reembolso pero este será especificado al comprar el producto. En tales casos la garantía solo cubrirá fallas de fábrica y sólo se hará efectiva cuando el producto se haya usado correctamente. La garantía no cubre averías o daños ocasionados por uso indebido. Los términos de la garantía están asociados a fallas de fabricación y funcionamiento en condiciones normales de los productos y sólo se harán efectivos estos términos si el equipo ha sido usado correctamente. Esto incluye:
-
-
-– De acuerdo a las especificaciones técnicas indicadas para cada producto.
-– En condiciones ambientales acorde con las especificaciones indicadas por el fabricante.
-– En uso específico para la función con que fue diseñado de fábrica.
-– En condiciones de operación eléctricas acorde con las especificaciones y tolerancias indicadas.
-
-
-## COMPROBACIÓN ANTIFRAUDE
-
-
-La compra del cliente puede ser aplazada para la comprobación antifraude. También puede ser suspendida por más tiempo para una investigación más rigurosa, para evitar transacciones fraudulentas.
-
-
-## PRIVACIDAD
-
-
-Este Campanadas garantiza que la información personal que usted envía cuenta con la seguridad necesaria. Los datos ingresados por usuario o en el caso de requerir una validación de los pedidos no serán entregados a terceros, salvo que deba ser revelada en cumplimiento a una orden judicial o requerimientos legales.
-
-
-La suscripción a boletines de correos electrónicos publicitarios es voluntaria y podría ser seleccionada al momento de crear su cuenta.
-
-
-Campanadas reserva los derechos de cambiar o de modificar estos términos sin previo aviso.
-
-
-Estas terminos y condiciones se han generado en terminosycondicionesdeusoejemplo.com.        
+お問い合わせの際に受け取るメールアドレスと内容は、返信や問題への対応に利用します。本ウェブサイトの提供・保護に必要な技術情報を、ホスティング事業者が処理する場合があります。開発者が保有する情報について、確認、訂正、削除などをご希望の場合は[サポート窓口](mailto:yuta322@gmail.com)にご連絡ください。[Appleのプライバシーポリシー](https://www.apple.com/legal/privacy/)もご参照ください。
